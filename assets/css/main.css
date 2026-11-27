@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    Base & Reset
    ========================================================================== */
 * {
@@ -819,11 +819,16 @@ a:focus-visible, button:focus-visible {
   }
 
   .site-header {
-    padding: 0.75rem 4vw;
+    column-gap: 0.75rem;
+  }
+
+  .site-header nav {
+    min-width: 0;
   }
 
   .nav-links {
     gap: 0.85rem;
+    overflow-x: auto;
   }
 }
 
@@ -841,8 +846,6 @@ a:focus-visible, button:focus-visible {
 
   .nav-links {
     gap: 0.6rem;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
   }
 
   .nav-item a {
